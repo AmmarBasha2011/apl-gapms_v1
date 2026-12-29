@@ -1,0 +1,20 @@
+{
+  "name": "gapms_v1",
+  "package": "gapms",
+  "version": "1.0.0",
+  "title": "مكتبة gapms_v1 للغة APL",
+  "description": "مكتبة gapms_v1 للغة APL. كلمات عربية للغة APL تلف حزمة gapms_v1.",
+  "entry": "gapms_v1_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gapms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gapms_v1"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gapms_v1"
+}
